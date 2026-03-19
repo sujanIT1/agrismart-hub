@@ -1,0 +1,135 @@
+/* ============================================================
+   AgriSmart Hub — Global Styles
+   Aesthetic: Earthy organic warmth meets clean editorial layout
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+/* ── CSS Variables ── */
+:root {
+  --green-deep:    #1a3a2a;
+  --green-mid:     #2d6a4f;
+  --green-fresh:   #52b788;
+  --green-light:   #b7e4c7;
+  --gold:          #d4a017;
+  --gold-light:    #f5e6a3;
+  --cream:         #fdf8f0;
+  --white:         #ffffff;
+  --text-dark:     #1c1c1e;
+  --text-mid:      #4a4a4a;
+  --text-light:    #888;
+  --card-shadow:   0 4px 24px rgba(26,58,42,0.10);
+  --card-hover:    0 8px 36px rgba(26,58,42,0.18);
+  --radius-sm:     8px;
+  --radius-md:     14px;
+  --radius-lg:     22px;
+  --transition:    all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ── Reset & Base ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: var(--cream);
+  color: var(--text-dark);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+  line-height: 1.2;
+}
+
+/* ── App Shell ── */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  padding-top: 72px; /* navbar height */
+}
+
+/* ── Footer ── */
+.footer {
+  background: var(--green-deep);
+  color: rgba(255,255,255,0.7);
+  text-align: center;
+  padding: 1.4rem;
+  font-size: 0.875rem;
+  letter-spacing: 0.02em;
+}
+
+/* ── Utility ── */
+.container {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.section-title {
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  color: var(--green-deep);
+  margin-bottom: 0.4rem;
+}
+
+.section-subtitle {
+  color: var(--text-mid);
+  font-size: 1.05rem;
+  margin-bottom: 2.5rem;
+}
+
+/* ── Buttons ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.6rem;
+  border-radius: var(--radius-sm);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: var(--transition);
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: var(--green-mid);
+  color: var(--white);
+}
+.btn-primary:hover {
+  background: var(--green-deep);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(45,106,79,0.35);
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: var(--green-deep);
+}
+.btn-gold:hover {
+  background: #b8880e;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(212,160,23,0.35);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--green-mid);
+  border: 2px solid var(--green-mid);
+}
+.btn-outline:hover {
+  background: var(--green-mid);
+  color: var(--white);
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .main-content { padding-top: 64px; }
+}
